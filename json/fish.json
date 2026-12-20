@@ -79,16 +79,6 @@
       "ext": "ASH3HkV5cxNhNR9+uQe0sWYxUWHzEywHT3rcYOx+wsK4Jx+sBd0qMO9kFic1Rc1osAMsAsTlMgabd1Ky2kmzQ/Y="
     },
     {
-      "key": "mandian",
-      "name": "🐢┆慢点┆4K",
-      "type": 3,
-      "api": "csp_ManDian",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "AU08qHcswQQ9GUNUYMdLgyq8HzPCy1gUxku0nrQgOwfSJrT0LgwdrXoWPVK+x4n+QQ8KbuVPdzA5/U2YL7fQmH8="
-    },
-    {
       "key": "KanJu",
       "name": "🎬┆流映┆4K",
       "type": 3,
@@ -170,16 +160,6 @@
       "quickSearch": 1,
       "filterable": 0,
       "ext": "AWbn5kTXI16R4Cr+RX4aHt0T+030j7BuQXZ0VHk8l3hKv+5UxjC4Ssjj/nyFAW+NCs8Pu72w7WrsQ1hQduHbfNE="
-    },
-    {
-      "key": "马猴影视",
-      "name": "🐒┆马猴┆APP",
-      "type": 3,
-      "api": "csp_App3Q",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "Aalts9S0kZVe1LnLnDkMQZgi4p/BQkgyXW3CiozzZwpXllkvgFr5ojgmcjYPyW+qWPP9aDwMqWoI7WYz/y7OXcc="
     },
     {
       "key": "VideoX",
@@ -686,6 +666,6 @@
   "spider": "https://18006.kstore.space/spider/fish-spider.jar",
   "danmaku": "http://127.0.0.1:5266/danmu/webhtv?name={name}&episode={episode}",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
-  "notice": "自存不商用 261113",
+  "notice": "自存不商用 261217 待确认",
   "logo": "https://18006.kstore.space/logo2.jpg"
 }
